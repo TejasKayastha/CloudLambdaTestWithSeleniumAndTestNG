@@ -183,6 +183,9 @@
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite thread-count=&quot;4&quot; name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.utils.ExtentReportListener&quot;/&gt;
+  &lt;/listeners&gt;
   &lt;test thread-count=&quot;4&quot; name=&quot;ChromeTest&quot;&gt;
     &lt;parameter name=&quot;browserVersion&quot; value=&quot;138.0&quot;/&gt;
     &lt;parameter name=&quot;browserName&quot; value=&quot;Chrome&quot;/&gt;
@@ -265,19 +268,19 @@ data.addRows(4);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'login')
 data.setCell(0, 2, 'com.LTtest.LTExample')
-data.setCell(0, 3, 24673);
+data.setCell(0, 3, 29219);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'login')
 data.setCell(1, 2, 'com.LTtest.LTExample')
-data.setCell(1, 3, 19013);
+data.setCell(1, 3, 18980);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'login')
 data.setCell(2, 2, 'com.LTtest.LTExample')
-data.setCell(2, 3, 14516);
+data.setCell(2, 3, 12505);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'login')
 data.setCell(3, 2, 'com.LTtest.LTExample')
-data.setCell(3, 3, 10148);
+data.setCell(3, 3, 11846);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
@@ -315,15 +318,15 @@ return data;
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(Chrome, 138.0, Windows 11)</span>
-                <span class="method-start">14567 ms</span>
+                <span class="method-start">12828 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(FireFox, 138.0, Windows 11)</span>
-                <span class="method-start">24741 ms</span>
+                <span class="method-start">24734 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(Edge, 138.0, Windows 11)</span>
-                <span class="method-start">43762 ms</span>
+                <span class="method-start">43785 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
