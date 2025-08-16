@@ -10,6 +10,7 @@ import org.openqa.selenium.HasAuthentication;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.UsernameAndPassword;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.devtools.DevTools;
 import org.openqa.selenium.devtools.HasDevTools;
 import org.openqa.selenium.remote.Augmenter;
@@ -22,21 +23,33 @@ public class BasicAuthentication {
 
     public void setup() throws MalformedURLException {
 
-        DesiredCapabilities capabilities = new DesiredCapabilities();
-        capabilities.setCapability("browserName", "Chrome");
-        capabilities.setCapability("browserVersion", "127");
-        Map<String, Object> ltOptions = new HashMap<>();
-        ltOptions.put("user", System.getenv("LT_USERNAME"));
-        ltOptions.put("accessKey", System.getenv("LT_ACCESS_KEY"));
-        ltOptions.put("build", "Selenium 4");
-        ltOptions.put("name", this.getClass().getName());
-        ltOptions.put("platformName", "Windows 10");
-        ltOptions.put("seCdp", true);
-        ltOptions.put("selenium_version", "4.23.0");
-        capabilities.setCapability("LT:Options", ltOptions);
-
-        driver = new RemoteWebDriver(new URL(hubURL), capabilities);
-        System.out.println(driver);
+//        DesiredCapabilities capabilities = new DesiredCapabilities();
+//        capabilities.setCapability("browserName", "Chrome");
+//        capabilities.setCapability("browserVersion", "127");
+//        Map<String, Object> ltOptions = new HashMap<>();
+//        ltOptions.put("user", System.getenv("LT_USERNAME"));
+//        ltOptions.put("accessKey", System.getenv("LT_ACCESS_KEY"));
+//        ltOptions.put("build", "Selenium 4");
+//        ltOptions.put("name", this.getClass().getName());
+//        ltOptions.put("platformName", "Windows 10");
+//        ltOptions.put("seCdp", true);
+//        ltOptions.put("selenium_version", "4.23.0");
+//        capabilities.setCapability("LT:Options", ltOptions);
+//
+//        driver = new RemoteWebDriver(new URL(hubURL), capabilities);
+//        System.out.println(driver);
+    	
+    	ChromeOptions browserOptions = new ChromeOptions();
+    	browserOptions.setPlatformName("Windows 11");
+    	browserOptions.setBrowserVersion("138");
+    	HashMap<String, Object> ltOptions = new HashMap<String, Object>();
+    	ltOptions.put("username", "tejaskayastha2023");
+    	ltOptions.put("accessKey", "LT_wwQDKWswP5UlVLP1Xl8jP8HLZ0PRg4jlxfYlWWCA4wyg0Fe");
+    	ltOptions.put("build", "SeleniumTest");
+    	ltOptions.put("project", "LambdaTestWithSelenium");
+    	ltOptions.put("selenium_version", "4.0.0");
+    	ltOptions.put("w3c", true);
+    	browserOptions.setCapability("LT:Options", ltOptions);
     }
 
     public void authentication() {

@@ -18,7 +18,7 @@
 				<artifactId>maven-compiler-plugin</artifactId>
 				<version>3.7.0</version>
 				<configuration>
-					<release>10</release>
+					<release>11</release>
 				</configuration>
 			</plugin>
 			<plugin>
@@ -34,7 +34,18 @@
 			<artifactId>selenium-java</artifactId>
 			<version>4.23.1</version>
 		</dependency>
+	
+	    <!-- TestNG dependency -->
+	    <dependency>
+	        <groupId>org.testng</groupId>
+	        <artifactId>testng</artifactId>
+	        <version>7.10.2</version>
+	        <scope>test</scope>
+	    </dependency>
+</dependencies>
 
-	</dependencies>
+
+
+	
 
 </project>

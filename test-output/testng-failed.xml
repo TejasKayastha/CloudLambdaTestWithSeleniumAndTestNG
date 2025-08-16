@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="4" name="ChromeTest(failed)">
+    <parameter name="browserVersion" value="138.0"/>
+    <parameter name="browserName" value="Chrome"/>
+    <parameter name="OSVersion" value="Windows 10"/>
+    <classes>
+      <class name="com.LTtest.LTExample">
+        <methods>
+          <include name="login" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.LTtest.LTExample -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+  <test thread-count="4" name="ChromeTestWindow11(failed)">
+    <parameter name="browserVersion" value="138.0"/>
+    <parameter name="browserName" value="Chrome"/>
+    <parameter name="OSVersion" value="Windows 11"/>
+    <classes>
+      <class name="com.LTtest.LTExample">
+        <methods>
+          <include name="login" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.LTtest.LTExample -->
+    </classes>
+  </test> <!-- ChromeTestWindow11(failed) -->
+  <test thread-count="4" name="FireFoxTest(failed)">
+    <parameter name="browserVersion" value="138.0"/>
+    <parameter name="browserName" value="FireFox"/>
+    <parameter name="OSVersion" value="Windows 11"/>
+    <classes>
+      <class name="com.LTtest.LTExample">
+        <methods>
+          <include name="login" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.LTtest.LTExample -->
+    </classes>
+  </test> <!-- FireFoxTest(failed) -->
+  <test thread-count="4" name="EdgeTest(failed)">
+    <parameter name="browserVersion" value="138.0"/>
+    <parameter name="browserName" value="Edge"/>
+    <parameter name="OSVersion" value="Windows 11"/>
+    <classes>
+      <class name="com.LTtest.LTExample">
+        <methods>
+          <include name="login" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.LTtest.LTExample -->
+    </classes>
+  </test> <!-- EdgeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
